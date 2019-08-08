@@ -80,3 +80,31 @@ backend default {
     .port = "8080";
 }
 ```
+
+
+### 80 番ポートで LISTEN させる
+
+https://varnish-cache.org/docs/6.2/tutorial/putting_varnish_on_port_80.html
+
+その前に nginx （等の web サーバ）を適当な別のポートで LISTEN するようにしておく。
+
+```
+  server {
+    listen 10080;
+    location / {
+      proxy_set_header Host $host;
+      proxy_pass http://app;
+    }
+  }
+```
+
+`/etc/default/varnish` を編集
+
+```
+- DAEMON_OPTS="-a :6081 \
++ DAEMON_OPTS="-a :80 \
+             -T localhost:6082 \
+             -f /etc/varnish/default.vcl \
+             -S /etc/varnish/secret \
+             -s malloc,256m"
+```
