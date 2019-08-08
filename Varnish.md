@@ -11,7 +11,7 @@ https://varnish-cache.org/docs/5.2/
 ### エラーの内容
 
 ```
-# service varnish restart
+# systemctl start varnish
 Failed to restart varnish.service: Unit varnish.service is masked.
 ```
 
@@ -71,13 +71,19 @@ which varnishd
 ### 起動
 
 ```
-service varnish start
+systemctl start varnish
 ```
 
 または
 
 ```
 varnishd -a :6081 -T localhost:6082 -b localhost:8080
+```
+
+忘れないうちに enable しとこう
+
+```
+systemctl enable varnish
 ```
 
 ### 設定ファイル
