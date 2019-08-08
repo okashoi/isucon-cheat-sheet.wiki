@@ -18,8 +18,6 @@ varnishd -V
 
 ## ソースからコンパイル
 
-※ソースからコンパイルするとなんかうまく起動できないので、問題の解消方法がわかるまでパッケージマネージャ経由で入れたほうが良さそう
-
 以下の通りにやる。
 
 https://varnish-cache.org/docs/6.2/installation/install.html#build-dependencies-on-debian-ubuntu
