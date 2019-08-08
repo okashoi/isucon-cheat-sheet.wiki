@@ -13,7 +13,7 @@ apt-get install varnish
 バージョンの確認
 
 ```bash
-# varnishd -V
+varnishd -V
 ```
 
 ## ソースからコンパイル
@@ -65,3 +65,16 @@ service varnish start
 varnishd -a :6081 -T localhost:6082 -b localhost:8080
 ```
 
+### 設定ファイル
+
+`/etc/varnish/default.vcl`
+
+基本は以下の箇所を目的に合わせて編集すればよい。
+
+```
+# Default backend definition. Set this to point to your content server.
+backend default {
+    .host = "127.0.0.1";
+    .port = "8080";
+}
+```
