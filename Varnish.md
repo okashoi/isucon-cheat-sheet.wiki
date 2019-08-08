@@ -105,8 +105,26 @@ mkdir -p /etc/systemd/system/varnish.service.d
 vim /etc/systemd/system/varnish.service.d/customexec.conf
 ```
 
+
+最新版の場合
+
 ```
 [Service]
 ExecStart=
 ExecStart=/usr/sbin/varnishd -a :80 -T localhost:6082 -f /etc/varnish/default.vcl -S /etc/varnish/secret -s default,256m
 ```
+
+v5.2 の場合
+```
+[Service]
+ExecStart=
+ExecStart=/usr/sbin/varnishd -a :80 -T localhost:6082 -f /etc/varnish/default.vcl -S /etc/varnish/secret -s malloc,256m
+```
+
+再起動
+
+```
+systemctl daemon-reload
+systemctl restart varnish
+```
+
