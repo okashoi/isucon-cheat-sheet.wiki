@@ -1,1 +1,1 @@
-Welcome to the isucon-cheat-sheet wiki!
+## ISUCON 用カンペ
