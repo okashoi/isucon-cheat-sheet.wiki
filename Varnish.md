@@ -94,6 +94,11 @@ backend default {
 }
 ```
 
+再起動
+
+```
+systemctl restart varnish
+```
 
 ### 80 番ポートで LISTEN させる
 
