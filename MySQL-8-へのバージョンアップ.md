@@ -30,3 +30,12 @@ apt-key adv --keyserver keys.gnupg.net --recv-keys 8C718D3B5072E1F5
 apt-get update
 apt-get install mysql-server
 ```
+
+インストール中にパスワード認証方式ついて聞かれるけど、ISUCON 目的であれば `Use Legacy Authentication Method (Retain MySQL 5.x Compatibility)` を選べば良いと思う。
+
+
+確認
+
+```
+systemctl status mysql
+```
