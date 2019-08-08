@@ -101,6 +101,11 @@ https://varnish-cache.org/docs/6.2/tutorial/putting_varnish_on_port_80.html
 `/etc/systemd/system/varnish.service.d/customexec.conf` を作成し、以下の内容を記述。
 
 ```
+mkdir -p /etc/systemd/system/varnish.service.d
+vim /etc/systemd/system/varnish.service.d/customexec.conf
+```
+
+```
 [Service]
 ExecStart=
 ExecStart=/usr/sbin/varnishd -a :80 -T localhost:6082 -f /etc/varnish/default.vcl -S /etc/varnish/secret -s default,256m
