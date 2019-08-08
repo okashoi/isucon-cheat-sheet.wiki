@@ -2,7 +2,22 @@
 
 ## ドキュメント
 
-https://varnish-cache.org/docs/6.2/
+~https://varnish-cache.org/docs/6.2/~
+
+エラーが起こるので解消方法がわかるまで、古いバージョンを使う。
+
+https://varnish-cache.org/docs/5.2/
+
+### エラーの内容
+
+```
+# service varnish restart
+Failed to restart varnish.service: Unit varnish.service is masked.
+```
+
+`systemctl status varnish` で確認すると `Manager got SIGINT` って出てる
+
+```
 
 ## パッケージマネージャからインストール
 
@@ -16,7 +31,7 @@ apt-get install varnish
 varnishd -V
 ```
 
-## ソースからコンパイル
+## ソースからコンパイル（最新版）
 
 以下の通りにやる。
 
@@ -129,4 +144,3 @@ ExecStart=/usr/sbin/varnishd -F -a :80 -T localhost:6082 -f /etc/varnish/default
 systemctl daemon-reload
 systemctl restart varnish
 ```
-
