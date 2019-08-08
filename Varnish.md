@@ -8,7 +8,7 @@
 
 https://varnish-cache.org/docs/5.2/
 
-### エラーの内容
+### [参考]エラーの内容
 
 ```
 # systemctl start varnish
