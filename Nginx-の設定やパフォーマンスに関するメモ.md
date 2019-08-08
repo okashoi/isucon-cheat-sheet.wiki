@@ -1,4 +1,4 @@
-## 参考資料
+## 参考資料（読んどく）
 
 * https://gist.github.com/koudaiii/386eb55a29b1adc19c5e
 * https://qiita.com/iwai/items/1e29adbdd269380167d2
