@@ -1,0 +1,67 @@
+リバースプロキシ
+
+## ドキュメント
+
+https://varnish-cache.org/docs/6.2/
+
+## パッケージマネージャからインストール
+
+```bash
+apt-get install varnish
+```
+
+バージョンの確認
+
+```bash
+# varnishd -V
+```
+
+## ソースからコンパイル
+
+以下の通りにやる。
+
+https://varnish-cache.org/docs/6.2/installation/install.html#build-dependencies-on-debian-ubuntu
+
+```bash
+apt-get install \
+    make \
+    automake \
+    autotools-dev \
+    libedit-dev \
+    libjemalloc-dev \
+    libncurses-dev \
+    libpcre3-dev \
+    libtool \
+    pkg-config \
+    python3-docutils \
+    python3-sphinx \
+    autoconf-archive \
+    git
+git clone https://github.com/varnishcache/varnish-cache 
+cd varnish-cache
+sh autogen.sh
+./configure
+make
+make install
+```
+
+確認
+
+```
+which varnishd
+```
+
+## 使い方
+
+### 起動
+
+```
+service varnish start
+```
+
+または
+
+```
+varnishd -a :6081 -T localhost:6082 -b localhost:8080
+```
+
