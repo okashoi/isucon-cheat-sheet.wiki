@@ -127,7 +127,6 @@ mkdir -p /etc/systemd/system/varnish.service.d
 vim /etc/systemd/system/varnish.service.d/customexec.conf
 ```
 
-
 最新版の場合
 
 ```
@@ -146,6 +145,9 @@ ExecStart=/usr/sbin/varnishd -F -a :80 -T localhost:6082 -f /etc/varnish/default
 `-F` の根拠は下記 issue を参照。
 
 * https://github.com/varnishcache/pkg-varnish-cache/issues/88
+
+
+`/etc/systemd/system/varnish.service` を編集すればよい？
 
 再起動
 
