@@ -155,3 +155,18 @@ ExecStart=/usr/sbin/varnishd -F -a :80 -T localhost:6082 -f /etc/varnish/default
 systemctl daemon-reload
 systemctl restart varnish
 ```
+
+
+## ログの設定
+
+[Varnish NCSA](https://varnish-cache.org/docs/trunk/reference/varnishncsa.html)という別プロセスで動いている。
+
+設定ファイルは
+
+`/lib/systemd/system/varnishncsa.service` にある。
+
+### Kataribe 用設定
+
+https://github.com/matsuu/kataribe#varnishncsa
+
+
