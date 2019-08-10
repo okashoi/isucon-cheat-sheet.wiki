@@ -17,8 +17,6 @@ Failed to restart varnish.service: Unit varnish.service is masked.
 
 `systemctl status varnish` で確認すると `Manager got SIGINT` って出てる
 
-```
-
 ## パッケージマネージャからインストール
 
 ```bash
