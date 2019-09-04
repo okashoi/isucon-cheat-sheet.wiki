@@ -4,10 +4,10 @@
 
 ```
 [mysqld]
-slow_query_log = 1
-slow_query_log_file = /var/log/mysql/mysql-slow.log
-long_query_time = 0.1
-log-queries-not-using-indexes
+slow_query_log=1
+slow_query_log_file=/var/log/mariadb/slow.log
+long_query_time=0.1
+log_queries_not_using_indexes=ON
 ```
 
 確認
