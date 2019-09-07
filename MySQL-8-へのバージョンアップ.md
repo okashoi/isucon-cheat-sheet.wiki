@@ -5,6 +5,8 @@
 
 ## 手順
 
+### Ubuntu の場合
+
 ```
 curl -o mysql.deb https://repo.mysql.com/mysql-apt-config_0.8.10-1_all.deb
 dpkg -i mysql.deb
@@ -38,4 +40,17 @@ apt-get install mysql-server
 
 ```
 systemctl status mysql
+```
+
+---
+
+
+### CentOS の場合
+
+```
+systemctl stop mariadb
+yum remove mariadb*
+rpm -Uvh http://dev.mysql.com/get/mysql80-community-release-el7-3.noarch.rpm
+yum install mysql-community-server
+systemctl enable --now mariadb
 ```
