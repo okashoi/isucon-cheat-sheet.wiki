@@ -22,7 +22,7 @@ $ sudo chmod +x flamegraph.pl
 あとは（pprof がアプリケーション側に設定されていれば）以下のコマンドを実行すれば OK。
 
 ```
-$ go-torch --url http://localhost:6060/debug/pprof/profile -p >
+$ go-torch --url http://localhost:6060/debug/pprof/profile -p > torch.svg
 ```
 
 よくこんな Make ターゲットを作ったりする。
